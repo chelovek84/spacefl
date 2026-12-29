@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- folder back with its tab -->
+  <path d="M12 28 a8 8 0 0 1 8 -8 h28 a8 8 0 0 1 6 3 l7 8 h47 a8 8 0 0 1 8 8 v61 a8 8 0 0 1 -8 8 h-88 a8 8 0 0 1 -8 -8 z" fill="#1d4f91"/>
+  <!-- folder front -->
+  <path d="M12 46 h104 v54 a8 8 0 0 1 -8 8 h-88 a8 8 0 0 1 -8 -8 z" fill="#3584e4"/>
+  <path d="M12 46 h104 v4 h-104 z" fill="#62a0ea"/>
+  <!-- stars -->
+  <g fill="#ffffff"><circle cx="42" cy="59" r="2.5"/><circle cx="87" cy="99" r="2.5"/><circle cx="96" cy="60" r="2"/><circle cx="33" cy="95" r="2"/></g>
+  <!-- planet and its ring, the front half over it -->
+  <g transform="translate(64 78) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="38" ry="11" fill="#f9dfa0"/>
+    <ellipse cx="0" cy="0" rx="31" ry="6.5" fill="#3584e4"/>
+    <circle cx="0" cy="0" r="19" fill="#f6b73c"/>
+    <polygon fill="#f9e8bd" points="-38,0 -36,3.5 -30,6.8 -20,9.4 -10,10.6 0,11 10,10.6 20,9.4 30,6.8 36,3.5 38,0 31,0 28,2.8 20,5 10,6.2 0,6.5 -10,6.2 -20,5 -28,2.8 -31,0"/>
+  </g>
+</svg>

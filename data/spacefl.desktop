@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=SpaceFL
+GenericName=File Manager
+Comment=Browse, copy and organize files
+Exec=spacefl %F
+Icon=spacefl
+Terminal=false
+Categories=System;FileTools;FileManager;
+Keywords=files;folders;explorer;browser;disk;
+MimeType=inode/directory;
+StartupWMClass=spacefl

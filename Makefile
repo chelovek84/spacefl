@@ -34,9 +34,9 @@ CXXFLAGS   ?= -O2
 CXXFLAGS   += -std=c++17 -Wall -Wextra -Wno-unused-parameter -pthread
 CPPFLAGS   += -DSPACEFL_VERSION=\"$(VERSION)\" \
               $(shell $(FLTK_CONFIG) --use-images --cxxflags) \
-              $(shell $(PKG_CONFIG) --cflags gio-unix-2.0)
+              $(shell $(PKG_CONFIG) --cflags gio-unix-2.0 pangocairo)
 LDLIBS     += $(shell $(FLTK_CONFIG) --use-images --ldflags) \
-              $(shell $(PKG_CONFIG) --libs gio-unix-2.0) -pthread
+              $(shell $(PKG_CONFIG) --libs gio-unix-2.0 pangocairo) -ldl -pthread
 
 SRCS = $(wildcard src/*.cpp)
 OBJS = $(SRCS:src/%.cpp=obj/%.o)

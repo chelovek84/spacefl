@@ -4,7 +4,13 @@
 #include <string>
 #include <vector>
 
-struct DesktopLook { std::string icon_theme, font; int font_px; };
+struct DesktopLook {
+  std::string icon_theme, font;
+  int font_px;
+  // How to draw letters; -1 or "" when the desktop doesn't say.
+  int antialias = -1, hinting = -1;
+  std::string hint_style, rgba;
+};
 const DesktopLook &desktop_look();
 
 // First of `names` the theme has at `size` pixels; nullptr if none. Cached.

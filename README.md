@@ -17,7 +17,7 @@ SpaceFL is a small native program built with [FLTK](https://www.fltk.org/) 1.4 f
 - **Progress you can control.** Longer jobs show their speed and time left in a strip at the bottom, with pause and cancel. The window never freezes.
 - **Quick to move around.** Type a name to jump to it, Ctrl+L to type a path (Tab completes it), back and forward like a browser. Folders update by themselves when something changes.
 - **Bookmarks and devices.** The sidebar shows the bookmarks you already have in GTK file managers, and your disks: click one to mount it.
-- **Fits your desktop.** Uses your icon theme and font (read from the Xfce or GTK settings). Light and dark themes.
+- **Fits your desktop.** Uses your icon theme, font and font smoothing (read from the Xfce or GTK settings). Light and dark themes.
 
 ![Split view](docs/screenshots/split-light.png)
 
@@ -38,7 +38,7 @@ This is still a young program. Keep backups, as you should with any file manager
 A Linux system with FLTK 1.4. On Debian and Ubuntu releases that have the `libfltk1.4-dev` package:
 
 ```sh
-sudo apt install build-essential pkg-config libfltk1.4-dev libglib2.0-dev
+sudo apt install build-essential pkg-config libfltk1.4-dev libglib2.0-dev libpango1.0-dev
 ```
 
 ## Build and install
@@ -94,6 +94,7 @@ src/model.cpp    folders, sorting, places, devices, opening files
 src/widgets.cpp  tabs, file view, sidebar, path field, themes
 src/dialogs.cpp  questions and the progress strip
 src/icons.cpp    icons and font of the desktop
+src/textfix.cpp  makes FLTK's text as sharp as GTK's
 src/main.cpp     window, menus, actions
 tests/           engine tests, and a GUI test that runs in a sandbox
 ```

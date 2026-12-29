@@ -35,6 +35,14 @@ const DesktopLook &desktop_look() {
     };
     l.icon_theme = find("IconThemeName", "gtk-icon-theme-name");
     font = find("FontName", "gtk-font-name");
+    auto number = [&](const char *xml, const char *key) {
+      std::string v = find(xml, key);
+      return v.empty() ? -1 : atoi(v.c_str());
+    };
+    l.antialias = number("Antialias", "gtk-xft-antialias");
+    l.hinting = number("Hinting", "gtk-xft-hinting");
+    l.hint_style = find("HintStyle", "gtk-xft-hintstyle");
+    l.rgba = find("RGBA", "gtk-xft-rgba");
     size_t sp = font.rfind(' ');
     double pt = sp == std::string::npos ? 0 : atof(font.c_str() + sp + 1);
     l.font = pt > 0 ? font.substr(0, sp) : "Sans";
